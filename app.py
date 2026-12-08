@@ -4,7 +4,7 @@ import joblib
 import pandas as pd
 
 st.set_page_config(
-    page_title="Heart Disease Prediction",
+    page_title="Heart Disease Prediction System",
     page_icon="❤️",
     layout="wide"
 )
@@ -31,17 +31,13 @@ if page == "Home":
 
 # HOME PAGE
 if page == "Home":
-
-    st.title("❤️ Heart Disease Prediction System")
+    st.subheader("📊 About the Project")
 
     col1, col2, col3 = st.columns(3)
 
     col1.metric("Input Parameters", "13")
     col2.metric("ML Algorithm", "Logistic Regression")
     col3.metric("Test Accuracy", "81.97%")
-
-
-    st.title("Heart Disease Prediction")
 
 
     st.divider()
@@ -70,7 +66,7 @@ if page == "Home":
 
     st.divider()
 
-    st.subheader("🎯 About This Project")
+    st.subheader("🎯 Objective of This Project")
 
     st.write("""
     This project is designed to predict the possibility
